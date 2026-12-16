@@ -1,4 +1,4 @@
-# group-split-leakage
+# Preventing leakage with group-aware splits
 
 A small, measurable demonstration of why **random train/validation splits are
 dangerous when your rows come in groups** — and how
@@ -48,17 +48,7 @@ tracks the fresh-group truth.
 | `toy_groupshufflesplit.py` | Minimal mechanics walkthrough of `GroupShuffleSplit` on an 8-row table |
 | `requirements.txt` | numpy, pandas, scikit-learn |
 
-```mermaid
-flowchart LR
-    D[Synthetic grouped dataset] --> R[Random row split]
-    D --> G[GroupShuffleSplit]
-    D --> F[Fresh groups seed=999]
-    R --> M1[RandomForest] --> S1[Inflated R2]
-    G --> M2[RandomForest] --> S2[Honest R2]
-    F --> S3[Ground-truth R2]
-    S1 -. compare .- S3
-    S2 -. matches .- S3
-```
+![Preventing leakage with group-aware splits workflow from Synthetic grouped dataset to Ground-truth R2](docs/architecture.svg)
 
 ## Run it
 

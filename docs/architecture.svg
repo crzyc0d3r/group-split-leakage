@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="684" viewBox="0 0 720 684" role="img" aria-labelledby="title description">
+  <title id="title">Preventing leakage with group-aware splits workflow from Synthetic grouped dataset to Ground-truth R2</title>
+  <desc id="description">Synthetic grouped dataset → Random row split. Synthetic grouped dataset → GroupShuffleSplit. Synthetic grouped dataset → Fresh groups seed=999. Random row split → RandomForest. RandomForest → Inflated R2. GroupShuffleSplit → RandomForest. RandomForest → Honest R2. Fresh groups seed=999 → Ground-truth R2. Inflated R2 — Ground-truth R2 (compare). Honest R2 — Ground-truth R2 (matches).</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-branch" class="glyph"><circle cx="12" cy="8" r="5"/><circle cx="12" cy="40" r="5"/><circle cx="36" cy="8" r="5"/><path d="M12 13v22m24-22c0 21-24 3-24 22"/></g>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-join" class="glyph"><circle cx="10" cy="8" r="5"/><circle cx="24" cy="40" r="5"/><circle cx="38" cy="8" r="5"/><path d="M10 13c0 12 14 7 14 22m14-22c0 12-14 7-14 22"/></g>
+    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
+  </defs>
+  <rect x="1" y="1" width="718" height="682" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M295.93,68.44 C266.92,81.2 233.61,95.84 203.54,109.07" class="edge-bg"/><path d="M295.93,68.44 C266.92,81.2 233.61,95.84 203.54,109.07" class="edge"/><polygon class="arrow" points="205.35,112.21 194.47,113.05 202.45,105.61"/></g>
+    <g class="gray"><path d="M372,68.29 C372,78.43 372,89.77 372,100.66" class="edge-bg"/><path d="M372,68.29 C372,78.43 372,89.77 372,100.66" class="edge"/><polygon class="arrow" points="375.6,100.32 372,110.62 368.39,100.32"/></g>
+    <g class="gray"><path d="M448.12,68.46 C467.97,80.51 487.54,95.95 501,115 516.73,137.26 523.56,166.96 526.42,191.72" class="edge-bg"/><path d="M448.12,68.46 C467.97,80.51 487.54,95.95 501,115 516.73,137.26 523.56,166.96 526.42,191.72" class="edge"/><polygon class="arrow" points="529.98,191.12 527.33,201.71 522.8,191.77"/></g>
+    <g class="gray"><path d="M118.34,183.43 C121.13,211.34 125.14,251.45 128.27,282.66" class="edge-bg"/><path d="M118.34,183.43 C121.13,211.34 125.14,251.45 128.27,282.66" class="edge"/><polygon class="arrow" points="131.84,282.21 129.28,292.82 124.67,282.93"/></g>
+    <g class="gray"><path d="M141.54,365.28 C144.17,375.53 147.12,387.02 149.94,398.01" class="edge-bg"/><path d="M141.54,365.28 C144.17,375.53 147.12,387.02 149.94,398.01" class="edge"/><polygon class="arrow" points="153.37,396.86 152.44,407.73 146.38,398.65"/></g>
+    <g class="gray"><path d="M371.44,183.43 C370.98,211.34 370.31,251.45 369.79,282.66" class="edge-bg"/><path d="M371.44,183.43 C370.98,211.34 370.31,251.45 369.79,282.66" class="edge"/><polygon class="arrow" points="373.39,282.56 369.62,292.8 366.19,282.44"/></g>
+    <g class="gray"><path d="M369,365.28 C369,375.42 369,386.77 369,397.65" class="edge-bg"/><path d="M369,365.28 C369,375.42 369,386.77 369,397.65" class="edge"/><polygon class="arrow" points="372.6,397.31 369,407.61 365.39,397.31"/></g>
+    <g class="gray"><path d="M530.22,274.26 C532.47,333.67 529.2,459.41 470,540.98 466.32,546.05 462.04,550.71 457.36,555" class="edge-bg"/><path d="M530.22,274.26 C532.47,333.67 529.2,459.41 470,540.98 466.32,546.05 462.04,550.71 457.36,555" class="edge"/><polygon class="arrow" points="459.86,557.61 449.59,561.29 455.32,552.01"/></g>
+    <g class="violet"><path d="M194.09,480.1 C213.57,499.19 239.52,522.92 265,540.98 276.29,548.99 288.86,556.67 301.24,563.63" class="edge-bg"/><path d="M194.09,480.1 C213.57,499.19 239.52,522.92 265,540.98 276.29,548.99 288.86,556.67 301.24,563.63" class="edge dash"/></g>
+    <g class="violet"><path d="M369,480.27 C369,505.04 369,538.72 369,563.53" class="edge-bg"/><path d="M369,480.27 C369,505.04 369,538.72 369,563.53" class="edge dash"/></g>
+    <g class="ink"><rect class="node" x="219.5" y="0" width="305" height="68" rx="14"/><circle class="well" cx="250.5" cy="34" r="20"/><use xlink:href="#i-grid" transform="translate(237.3,20.8) scale(.55)"/><text x="393" y="40" class="main">Synthetic grouped dataset</text></g>
+    <g class="blue"><rect class="node" x="0" y="114.99" width="230" height="68" rx="14"/><circle class="well" cx="31" cy="148.99" r="20"/><use xlink:href="#i-branch" transform="translate(17.8,135.79) scale(.55)"/><text x="136" y="154.99" class="main">Random row split</text></g>
+    <g class="blue"><rect class="node" x="256.5" y="114.99" width="231" height="68" rx="14"/><circle class="well" cx="287.5" cy="148.99" r="20"/><use xlink:href="#i-branch" transform="translate(274.3,135.79) scale(.55)"/><text x="393" y="154.99" class="main">GroupShuffleSplit</text></g>
+    <g class="green"><rect class="node" x="388" y="205.99" width="280" height="68" rx="14"/><circle class="well" cx="419" cy="239.99" r="20"/><use xlink:href="#i-join" transform="translate(405.8,226.79) scale(.55)"/><text x="549" y="245.99" class="main">Fresh groups seed=999</text></g>
+    <g class="blue"><rect class="node" x="31.5" y="296.99" width="203" height="68" rx="14"/><circle class="well" cx="62.5" cy="330.99" r="20"/><use xlink:href="#i-stack" transform="translate(49.3,317.79) scale(.55)"/><text x="154" y="336.99" class="main">RandomForest</text></g>
+    <g class="blue"><rect class="node" x="76.5" y="411.98" width="171" height="68" rx="14"/><circle class="well" cx="107.5" cy="445.98" r="20"/><use xlink:href="#i-stack" transform="translate(94.3,432.78) scale(.55)"/><text x="183" y="451.98" class="main">Inflated R2</text></g>
+    <g class="blue"><rect class="node" x="267.5" y="296.99" width="203" height="68" rx="14"/><circle class="well" cx="298.5" cy="330.99" r="20"/><use xlink:href="#i-stack" transform="translate(285.3,317.79) scale(.55)"/><text x="390" y="336.99" class="main">RandomForest</text></g>
+    <g class="blue"><rect class="node" x="286" y="411.98" width="166" height="68" rx="14"/><circle class="well" cx="317" cy="445.98" r="20"/><use xlink:href="#i-stack" transform="translate(303.8,432.78) scale(.55)"/><text x="390" y="451.98" class="main">Honest R2</text></g>
+    <g class="ink"><rect class="node" x="258.5" y="563.98" width="221" height="68" rx="14"/><circle class="well" cx="289.5" cy="597.98" r="20"/><use xlink:href="#i-check" transform="translate(276.3,584.78) scale(.55)"/><text x="390" y="603.98" class="main">Ground-truth R2</text></g>
+    <g class="violet"><rect class="pill" x="269" y="506.98" width="90" height="30" rx="10"/><text x="314" y="527.58" class="badge">compare</text></g>
+    <g class="violet"><rect class="pill" x="373" y="506.98" width="87" height="30" rx="10"/><text x="416.5" y="527.58" class="badge">matches</text></g>
+  </g>
+</svg>
